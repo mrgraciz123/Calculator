@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Calculator</title>
+</head>
+<body style="background-color: rgb(187, 221, 233); color: rgb(0, 0, 0); font-family: 'Times New Roman', Times, serif; font-size: 16px; line-height: 1.5; margin: 0; padding: 0, sans-serif; text-align: center;">
+    <h1>Aa gaye firse mera istemaal karne likho jo jodna ghatana hai</h1>
+
+    <!-- Add Form -->
+    <form action="/add" method="post">
+        <input type="text" name="num1" placeholder="First number" required>
+        <input type="text" name="num2" placeholder="Second number" required>
+        <button type="submit">Add</button>
+    </form>
+
+    <!-- Subtract Form -->
+    <form action="/subtract" method="post">
+        <input type="text" name="num1" placeholder="First number" required>
+        <input type="text" name="num2" placeholder="Second number" required>
+        <button type="submit">Subtract</button>
+    </form>
+
+    <!-- Multiply Form -->
+    <form action="/multiply" method="post">
+        <input type="text" name="num1" placeholder="First number" required>
+        <input type="text" name="num2" placeholder="Second number" required>
+        <button type="submit">Multiply</button>
+    </form>
+
+    <!-- Divide Form -->
+    <form action="/divide" method="post">
+        <input type="text" name="num1" placeholder="First number" required>
+        <input type="text" name="num2" placeholder="Second number" required>
+        <button type="submit">Divide</button>
+    </form>
+
+    <!-- Result Display -->
+    {% if result %}
+        <h2>{{ result }}</h2>
+    {% endif %}
+</body>
+</html>
